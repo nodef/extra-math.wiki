@@ -1,7 +1,7 @@
-Gives greatest common divisor of numbers.
+Gives greatest common divisor of numbers (aka GCD/HCF).
 
 ```javascript
-math.round(...n);
+math.gcd(...n);
 // n:   a list of numbers
 ```
 
