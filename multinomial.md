@@ -20,4 +20,4 @@ math.multinomial(1, 2, 3, 4);
 
 ### references
 
-- [Multinomial theorem](// https://en.wikipedia.org/wiki/Multinomial_theorem)
+- [Multinomial theorem](https://en.wikipedia.org/wiki/Multinomial_theorem)
