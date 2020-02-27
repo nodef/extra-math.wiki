@@ -9,11 +9,11 @@ math.median(...n);
 const math = require('extra-math');
 
 math.median(1, 7);
-// 1.5
+// 4
 
 math.median(1, 7, 8);
-// 2
+// 7
 
 math.median(1, 7, 8, 10);
-// 2.5
+// 7.5
 ```
