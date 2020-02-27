@@ -1,0 +1,19 @@
+Gives product of numbers (∏).
+
+```javascript
+math.product(...n);
+// n: a list of numbers
+```
+
+```javascript
+const math = require('extra-math');
+
+math.product(1, 2);
+// 2
+
+math.product(1, 2, 3);
+// 6
+
+math.product(1, 2, 3, 4);
+// 24
+```
