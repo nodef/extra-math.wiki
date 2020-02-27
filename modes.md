@@ -1,20 +1,20 @@
 Gives the values that appear most often.
 
 ```javascript
-math.mode(...n);
+math.modes(...n);
 // n: a list of numbers
 ```
 
 ```javascript
 const math = require('extra-math');
 
-math.mode(1, 2);
+math.modes(1, 2);
 // [1, 2]
 
-math.mode(1, 2, 2);
+math.modes(1, 2, 2);
 // [2]
 
-math.mode(1, 2, 2, 3, 3);
+math.modes(1, 2, 2, 3, 3);
 // [2, 3]
 ```
 
