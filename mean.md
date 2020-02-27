@@ -9,7 +9,7 @@ math.mean(...n);
 const math = require('extra-math');
 
 math.mean(1, 2);
-1.5
+// 1.5
 
 math.mean(1, 2, 3);
 // 2
