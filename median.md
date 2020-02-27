@@ -17,3 +17,8 @@ math.median(1, 7, 8);
 math.median(1, 7, 8, 10);
 // 7.5
 ```
+
+### references
+
+- [Calculating median - javascript @jdmdevdotnet](https://stackoverflow.com/questions/45309447/calculating-median-javascript)
+- [Median](https://en.wikipedia.org/wiki/Median)
