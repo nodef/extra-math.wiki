@@ -2,7 +2,7 @@ Gives sum of numbers (Σ).
 
 ```javascript
 math.sum(...n);
-// n:   a list of numbers
+// n: a list of numbers
 ```
 
 ```javascript
