@@ -9,14 +9,14 @@ math.binomial(...n);
 ```javascript
 const math = require('extra-math');
 
-math.binomial(1, 2);
-// 3
+math.binomial(4, 1);
+// 4
 
-math.binomial(1, 2, 3);
-// 60
+math.binomial(4, 2);
+// 6
 
-math.binomial(1, 2, 3, 4);
-// 12600
+math.binomial(4, 3);
+// 4
 ```
 
 ### references
