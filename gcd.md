@@ -2,7 +2,7 @@ Gives greatest common divisor of numbers (aka HCF).
 
 ```javascript
 math.gcd(...n);
-// n:   a list of numbers
+// n: a list of numbers
 ```
 
 ```javascript
