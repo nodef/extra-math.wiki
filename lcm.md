@@ -1,4 +1,5 @@
 Gives least common multiple of numbers.
+> Similar: [gcd], [lcm].
 
 ```javascript
 math.lcm(...n);
@@ -17,3 +18,6 @@ math.lcm(2, 3, 4);
 math.lcm(2, 3, 4, 5);
 // 60
 ```
+
+[gcd]: https://github.com/nodef/extra-math/wiki/gcd
+[lcm]: https://github.com/nodef/extra-math/wiki/lcm

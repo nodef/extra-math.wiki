@@ -1,4 +1,5 @@
 Gives the values that appear most often.
+> Similar: [mean], [median], [modes], [variance], [range].
 
 ```javascript
 math.modes(...n);
@@ -21,3 +22,9 @@ math.modes(1, 2, 2, 3, 3);
 ### references
 
 - [Mode (statistics)](https://en.wikipedia.org/wiki/Mode_(statistics))
+
+[mean]: https://github.com/nodef/extra-math/wiki/mean
+[median]: https://github.com/nodef/extra-math/wiki/median
+[modes]: https://github.com/nodef/extra-math/wiki/modes
+[variance]: https://github.com/nodef/extra-math/wiki/variance
+[range]: https://github.com/nodef/extra-math/wiki/range

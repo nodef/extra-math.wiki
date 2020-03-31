@@ -1,5 +1,5 @@
 Gets remainder of x/y with sign of x (truncated division).
-> Alternatives: [rem], [mod], [modp].
+> Similar: [rem], [mod], [modp].
 
 ```javascript
 math.rem(x, y);

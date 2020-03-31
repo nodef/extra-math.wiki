@@ -1,4 +1,5 @@
 Gives greatest common divisor of numbers.
+> Similar: [gcd], [lcm].
 
 ```javascript
 math.gcd(...n);
@@ -21,3 +22,6 @@ math.gcd(6, 15, 20);
 ### references
 
 - [Fastest way to compute the greatest common divisor](https://lemire.me/blog/2013/12/26/fastest-way-to-compute-the-greatest-common-divisor/)
+
+[gcd]: https://github.com/nodef/extra-math/wiki/gcd
+[lcm]: https://github.com/nodef/extra-math/wiki/lcm

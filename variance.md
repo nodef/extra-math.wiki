@@ -1,4 +1,5 @@
 Gives the mean of squared deviation of numbers from its mean.
+> Similar: [mean], [median], [modes], [variance], [range].
 
 ```javascript
 math.variance(...n);
@@ -21,3 +22,9 @@ math.variance(1, 2, 3, 4);
 ### references
 
 - [Variance](https://en.wikipedia.org/wiki/Variance)
+
+[mean]: https://github.com/nodef/extra-math/wiki/mean
+[median]: https://github.com/nodef/extra-math/wiki/median
+[modes]: https://github.com/nodef/extra-math/wiki/modes
+[variance]: https://github.com/nodef/extra-math/wiki/variance
+[range]: https://github.com/nodef/extra-math/wiki/range

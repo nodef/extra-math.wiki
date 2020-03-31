@@ -1,4 +1,5 @@
 Gives complementary error function value of number (approximation).
+> Similar: [erf], [erfc].
 
 ```javascript
 math.erfc(n);
@@ -24,3 +25,6 @@ math.erfc(1);
 - [timbre stats](http://pydoc.net/Python/timbre/1.0.0/timbre.stats/)
 - [jstat/jstat special.js](https://github.com/jstat/jstat/blob/master/src/special.js)
 - [Error function](https://en.wikipedia.org/wiki/Error_function)
+
+[erf]: https://github.com/nodef/extra-math/wiki/erf
+[erfc]: https://github.com/nodef/extra-math/wiki/erfc

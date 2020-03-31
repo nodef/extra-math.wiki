@@ -1,5 +1,5 @@
 Gets remainder of x/y with +ve sign (euclidean division).
-> Alternatives: [rem], [mod], [modp].
+> Similar: [rem], [mod], [modp].
 
 ```javascript
 math.modp(x, y);

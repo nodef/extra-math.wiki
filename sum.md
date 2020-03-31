@@ -1,4 +1,5 @@
 Gives sum of numbers (Σ).
+> Similar: [sum], [product].
 
 ```javascript
 math.sum(...n);
@@ -17,3 +18,6 @@ math.sum(1, 2, 3);
 math.sum(1, 2, 3, 4);
 // 10
 ```
+
+[sum]: https://github.com/nodef/extra-math/wiki/sum
+[product]: https://github.com/nodef/extra-math/wiki/product

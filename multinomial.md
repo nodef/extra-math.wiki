@@ -1,4 +1,5 @@
 Gives ways to put n objects in m bins (n=sum(ki)).
+> Similar: [binomial], [multinomial].
 
 ```javascript
 math.multinomial(...k);
@@ -21,3 +22,6 @@ math.multinomial(1, 2, 3, 4);
 ### references
 
 - [Multinomial theorem](https://en.wikipedia.org/wiki/Multinomial_theorem)
+
+[binomial]: https://github.com/nodef/extra-math/wiki/binomial
+[multinomial]: https://github.com/nodef/extra-math/wiki/multinomial

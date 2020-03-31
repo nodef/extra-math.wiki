@@ -1,4 +1,5 @@
 Gives average of numbers.
+> Similar: [mean], [median], [modes], [variance], [range].
 
 ```javascript
 math.mean(...n);
@@ -17,3 +18,9 @@ math.mean(1, 2, 3);
 math.mean(1, 2, 3, 4);
 // 2.5
 ```
+
+[mean]: https://github.com/nodef/extra-math/wiki/mean
+[median]: https://github.com/nodef/extra-math/wiki/median
+[modes]: https://github.com/nodef/extra-math/wiki/modes
+[variance]: https://github.com/nodef/extra-math/wiki/variance
+[range]: https://github.com/nodef/extra-math/wiki/range

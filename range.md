@@ -1,4 +1,5 @@
 Gives the difference between the largest and smallest values.
+> Similar: [mean], [median], [modes], [variance], [range].
 
 ```javascript
 math.range(...n);
@@ -21,3 +22,9 @@ math.range(1, 7, 8, 6);
 ### references
 
 - [Range (statistics)](https://en.wikipedia.org/wiki/Range_(statistics))
+
+[mean]: https://github.com/nodef/extra-math/wiki/mean
+[median]: https://github.com/nodef/extra-math/wiki/median
+[modes]: https://github.com/nodef/extra-math/wiki/modes
+[variance]: https://github.com/nodef/extra-math/wiki/variance
+[range]: https://github.com/nodef/extra-math/wiki/range
