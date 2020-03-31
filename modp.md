@@ -1,4 +1,5 @@
 Gets remainder of x/y with +ve sign (euclidean division).
+> Alternatives: [rem], [mod], [modp].
 
 ```javascript
 math.modp(x, y);
@@ -22,3 +23,7 @@ math.modp(1, -10);
 ### references
 
 - [Modulo operation](https://en.wikipedia.org/wiki/Modulo_operation)
+
+[rem]: https://github.com/nodef/extra-math/wiki/rem
+[mod]: https://github.com/nodef/extra-math/wiki/mod
+[modp]: https://github.com/nodef/extra-math/wiki/modp

@@ -1,4 +1,5 @@
 Gets remainder of x/y with sign of y (floored division).
+> Alternatives: [rem], [mod], [modp].
 
 ```javascript
 math.mod(x, y);
@@ -22,3 +23,7 @@ math.mod(1, -10);
 ### references
 
 - [Modulo operation](https://en.wikipedia.org/wiki/Modulo_operation)
+
+[rem]: https://github.com/nodef/extra-math/wiki/rem
+[mod]: https://github.com/nodef/extra-math/wiki/mod
+[modp]: https://github.com/nodef/extra-math/wiki/modp
