@@ -1,4 +1,4 @@
-Gives greatest common divisor of numbers (aka HCF).
+Gives greatest common divisor of numbers.
 
 ```javascript
 math.gcd(...n);

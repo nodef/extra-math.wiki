@@ -1,7 +1,7 @@
 Gives ways to choose k elements from a set of n elements.
 
 ```javascript
-math.binomial(...n);
+math.binomial(n, k);
 // n: elements in source set
 // k: elements in choose set
 ```

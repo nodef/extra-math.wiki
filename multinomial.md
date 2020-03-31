@@ -1,7 +1,7 @@
 Gives ways to put n objects in m bins (n=sum(ki)).
 
 ```javascript
-math.multinomial(...n);
+math.multinomial(...k);
 // k: objects per bin (ki)
 ```
 
