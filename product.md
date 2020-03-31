@@ -1,4 +1,5 @@
 Gives product of numbers (∏).
+> Similar: [sum], [product].
 
 ```javascript
 math.product(...n);
