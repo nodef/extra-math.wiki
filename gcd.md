@@ -1,4 +1,4 @@
-Gives greatest common divisor of numbers.
+Gives greatest common divisor of numbers. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [gcd], [lcm].
 
 ```javascript
@@ -25,3 +25,8 @@ math.gcd(6, 15, 20);
 
 [gcd]: https://github.com/nodef/extra-math/wiki/gcd
 [lcm]: https://github.com/nodef/extra-math/wiki/lcm
+[:running:]: https://npm.runkit.com/@extra-math/gcd
+[:vhs:]: https://asciinema.org/a/337184
+[:package:]: https://www.npmjs.com/package/@extra-math/gcd
+[:moon:]: https://www.npmjs.com/package/@extra-math/gcd.min
+[:ledger:]: https://unpkg.com/@extra-math/gcd/

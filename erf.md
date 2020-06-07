@@ -31,3 +31,4 @@ math.erf(1);
 [:package:]: https://www.npmjs.com/package/@extra-math/erf
 [:moon:]: https://www.npmjs.com/package/@extra-math/erf.min
 [:ledger:]: https://unpkg.com/@extra-math/erf/
+[:vhs:]: https://asciinema.org/a/337182

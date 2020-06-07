@@ -32,3 +32,4 @@ math.erfc(1);
 [:package:]: https://www.npmjs.com/package/@extra-math/erfc
 [:moon:]: https://www.npmjs.com/package/@extra-math/erfc.min
 [:ledger:]: https://unpkg.com/@extra-math/erfc/
+[:vhs:]: https://asciinema.org/a/337183

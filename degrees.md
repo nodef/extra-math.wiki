@@ -26,3 +26,4 @@ math.degrees(1);
 [:package:]: https://www.npmjs.com/package/@extra-math/degrees
 [:moon:]: https://www.npmjs.com/package/@extra-math/degrees.min
 [:ledger:]: https://unpkg.com/@extra-math/degrees/
+[:vhs:]: https://asciinema.org/a/337181
