@@ -1,4 +1,4 @@
-Gives error function value of number (approximation).
+Gives error function value of number (approximation). [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [erf], [erfc].
 
 ```javascript
@@ -27,3 +27,7 @@ math.erf(1);
 
 [erf]: https://github.com/nodef/extra-math/wiki/erf
 [erfc]: https://github.com/nodef/extra-math/wiki/erfc
+[:running:]: https://npm.runkit.com/@extra-math/erf
+[:package:]: https://www.npmjs.com/package/@extra-math/erf
+[:moon:]: https://www.npmjs.com/package/@extra-math/erf.min
+[:ledger:]: https://unpkg.com/@extra-math/erf/

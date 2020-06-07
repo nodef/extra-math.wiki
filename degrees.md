@@ -1,4 +1,4 @@
-Converts radians to degrees.
+Converts radians to degrees. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [radians], [degrees].
 
 ```javascript
@@ -22,3 +22,7 @@ math.degrees(1);
 
 [radians]: https://github.com/nodef/math/wiki/radians
 [degrees]: https://github.com/nodef/math/wiki/degrees
+[:running:]: https://npm.runkit.com/@extra-math/degrees
+[:package:]: https://www.npmjs.com/package/@extra-math/degrees
+[:moon:]: https://www.npmjs.com/package/@extra-math/degrees.min
+[:ledger:]: https://unpkg.com/@extra-math/degrees/

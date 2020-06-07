@@ -1,4 +1,4 @@
-Gives ways to choose k elements from a set of n elements.
+Gives ways to choose k elements from a set of n elements. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [binomial], [multinomial].
 
 ```javascript
@@ -27,3 +27,7 @@ math.binomial(4, 3);
 
 [binomial]: https://github.com/nodef/extra-math/wiki/binomial
 [multinomial]: https://github.com/nodef/extra-math/wiki/multinomial
+[:running:]: https://npm.runkit.com/@extra-math/binomial
+[:package:]: https://www.npmjs.com/package/@extra-math/binomial
+[:moon:]: https://www.npmjs.com/package/@extra-math/binomial.min
+[:ledger:]: https://unpkg.com/@extra-math/binomial/
