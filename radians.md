@@ -20,10 +20,10 @@ math.radians(60);
 
 - [radians(): Processing](https://processing.org/reference/radians_.html)
 
-[radians]: https://github.com/nodef/math/wiki/radians
-[degrees]: https://github.com/nodef/math/wiki/degrees
 [:running:]: https://npm.runkit.com/@extra-math/radians
 [:vhs:]: https://asciinema.org/a/337193
 [:package:]: https://www.npmjs.com/package/@extra-math/radians
 [:moon:]: https://www.npmjs.com/package/@extra-math/radians.min
 [:ledger:]: https://unpkg.com/@extra-math/radians/
+[radians]: https://github.com/nodef/extra-math/wiki/radians
+[degrees]: https://github.com/nodef/extra-math/wiki/degrees
