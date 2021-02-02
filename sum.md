@@ -13,7 +13,7 @@ Get sum of numbers (Σ).
 <br>
 
 ```javascript
-math.sum(n);
+math.sum(...n);
 // n: a list of numbers
 ```
 

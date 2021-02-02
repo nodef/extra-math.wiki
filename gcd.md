@@ -13,7 +13,7 @@ Get greatest common divisor of numbers.
 <br>
 
 ```javascript
-math.gcd(n);
+math.gcd(...n);
 // n: a list of numbers
 ```
 

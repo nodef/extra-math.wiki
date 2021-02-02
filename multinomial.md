@@ -13,7 +13,7 @@ Get ways to put n objects in m bins (n=sum(ki)).
 <br>
 
 ```javascript
-math.multinomial(k);
+math.multinomial(...k);
 // k: objects per bin (ki)
 ```
 

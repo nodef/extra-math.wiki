@@ -13,7 +13,7 @@ Get the difference between the largest and smallest values.
 <br>
 
 ```javascript
-math.range(n);
+math.range(...n);
 // n: a list of numbers
 ```
 

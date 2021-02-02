@@ -13,7 +13,7 @@ Get average of numbers.
 <br>
 
 ```javascript
-math.mean(n);
+math.mean(...n);
 // n: a list of numbers
 ```
 

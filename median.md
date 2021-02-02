@@ -13,7 +13,7 @@ Get the value separating the higher and lower halves of numbers.
 <br>
 
 ```javascript
-math.median(n);
+math.median(...n);
 // n: a list of numbers
 ```
 

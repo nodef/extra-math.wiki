@@ -13,7 +13,7 @@ Get the values that appear most often.
 <br>
 
 ```javascript
-math.modes(n);
+math.modes(...n);
 // n: a list of numbers
 ```
 

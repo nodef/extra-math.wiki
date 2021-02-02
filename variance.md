@@ -13,7 +13,7 @@ Get the mean of squared deviation of numbers from its mean.
 <br>
 
 ```javascript
-math.variance(n);
+math.variance(...n);
 // n: a list of numbers
 ```
 

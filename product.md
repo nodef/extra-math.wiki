@@ -13,7 +13,7 @@ Get product of numbers (∏).
 <br>
 
 ```javascript
-math.product(n);
+math.product(...n);
 // n: a list of numbers
 ```
 

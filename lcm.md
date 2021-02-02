@@ -13,7 +13,7 @@ Get least common multiple of numbers.
 <br>
 
 ```javascript
-math.lcm(n);
+math.lcm(...n);
 // n: a list of numbers
 ```
 
