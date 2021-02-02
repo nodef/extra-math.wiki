@@ -1,9 +1,17 @@
-Gives the value separating the higher and lower halves of numbers. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gives the value separating the higher and lower halves of numbers.
+[:package:](https://www.npmjs.com/package/@extra-math/median)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-math)
+[:running:](https://npm.runkit.com/@extra-math/median)
+[:vhs:](https://asciinema.org/a/337187)
+[:moon:](https://www.npmjs.com/package/@extra-math/median.min)
+[:scroll:](https://unpkg.com/@extra-math/median/)
+[:newspaper:](https://nodef.github.io/extra-math/)
+[:blue_book:](https://github.com/nodef/extra-math/wiki/)
 
 > Similar: [mean], [median], [modes], [variance], [range].
 
 ```javascript
-math.median(...n);
+math.median(n);
 // n: a list of numbers
 ```
 
@@ -30,8 +38,3 @@ math.median(1, 7, 8, 10);
 [modes]: https://github.com/nodef/extra-math/wiki/modes
 [variance]: https://github.com/nodef/extra-math/wiki/variance
 [range]: https://github.com/nodef/extra-math/wiki/range
-[:running:]: https://npm.runkit.com/@extra-math/median
-[:vhs:]: https://asciinema.org/a/337187
-[:package:]: https://www.npmjs.com/package/@extra-math/median
-[:moon:]: https://www.npmjs.com/package/@extra-math/median.min
-[:ledger:]: https://unpkg.com/@extra-math/median/

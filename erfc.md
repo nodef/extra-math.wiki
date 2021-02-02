@@ -1,4 +1,12 @@
-Gives complementary error function value of number (approximation). [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gives complementary error function value of number (approximation).
+[:package:](https://www.npmjs.com/package/@extra-math/erfc)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-math)
+[:running:](https://npm.runkit.com/@extra-math/erfc)
+[:vhs:](https://asciinema.org/a/337183)
+[:moon:](https://www.npmjs.com/package/@extra-math/erfc.min)
+[:scroll:](https://unpkg.com/@extra-math/erfc/)
+[:newspaper:](https://nodef.github.io/extra-math/)
+[:blue_book:](https://github.com/nodef/extra-math/wiki/)
 
 > Similar: [erf], [erfc].
 
@@ -29,8 +37,3 @@ math.erfc(1);
 
 [erf]: https://github.com/nodef/extra-math/wiki/erf
 [erfc]: https://github.com/nodef/extra-math/wiki/erfc
-[:running:]: https://npm.runkit.com/@extra-math/erfc
-[:package:]: https://www.npmjs.com/package/@extra-math/erfc
-[:moon:]: https://www.npmjs.com/package/@extra-math/erfc.min
-[:ledger:]: https://unpkg.com/@extra-math/erfc/
-[:vhs:]: https://asciinema.org/a/337183

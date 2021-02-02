@@ -1,9 +1,17 @@
-Gives average of numbers. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gives average of numbers.
+[:package:](https://www.npmjs.com/package/@extra-math/mean)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-math)
+[:running:](https://npm.runkit.com/@extra-math/mean)
+[:vhs:](https://asciinema.org/a/337186)
+[:moon:](https://www.npmjs.com/package/@extra-math/mean.min)
+[:scroll:](https://unpkg.com/@extra-math/mean/)
+[:newspaper:](https://nodef.github.io/extra-math/)
+[:blue_book:](https://github.com/nodef/extra-math/wiki/)
 
 > Similar: [mean], [median], [modes], [variance], [range].
 
 ```javascript
-math.mean(...n);
+math.mean(n);
 // n: a list of numbers
 ```
 
@@ -25,8 +33,3 @@ math.mean(1, 2, 3, 4);
 [modes]: https://github.com/nodef/extra-math/wiki/modes
 [variance]: https://github.com/nodef/extra-math/wiki/variance
 [range]: https://github.com/nodef/extra-math/wiki/range
-[:running:]: https://npm.runkit.com/@extra-math/mean
-[:vhs:]: https://asciinema.org/a/337186
-[:package:]: https://www.npmjs.com/package/@extra-math/mean
-[:moon:]: https://www.npmjs.com/package/@extra-math/mean.min
-[:ledger:]: https://unpkg.com/@extra-math/mean/

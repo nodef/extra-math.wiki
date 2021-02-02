@@ -1,4 +1,12 @@
-Gives ways to choose k elements from a set of n elements. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gives ways to choose k elements from a set of n elements.
+[:package:](https://www.npmjs.com/package/@extra-math/binomial)
+[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-math)
+[:running:](https://npm.runkit.com/@extra-math/binomial)
+[:vhs:](https://asciinema.org/a/337180)
+[:moon:](https://www.npmjs.com/package/@extra-math/binomial.min)
+[:scroll:](https://unpkg.com/@extra-math/binomial/)
+[:newspaper:](https://nodef.github.io/extra-math/)
+[:blue_book:](https://github.com/nodef/extra-math/wiki/)
 
 > Similar: [binomial], [multinomial].
 
@@ -28,8 +36,3 @@ math.binomial(4, 3);
 
 [binomial]: https://github.com/nodef/extra-math/wiki/binomial
 [multinomial]: https://github.com/nodef/extra-math/wiki/multinomial
-[:running:]: https://npm.runkit.com/@extra-math/binomial
-[:package:]: https://www.npmjs.com/package/@extra-math/binomial
-[:moon:]: https://www.npmjs.com/package/@extra-math/binomial.min
-[:ledger:]: https://unpkg.com/@extra-math/binomial/
-[:vhs:]: https://asciinema.org/a/337180
