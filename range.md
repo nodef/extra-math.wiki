@@ -7,7 +7,7 @@ math.range(...n);
 ```
 
 ```javascript
-const math = require('extra-math');
+const math = require("extra-math");
 
 math.range(1, 7);
 // 6

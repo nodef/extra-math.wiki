@@ -7,7 +7,7 @@ math.mean(...n);
 ```
 
 ```javascript
-const math = require('extra-math');
+const math = require("extra-math");
 
 math.mean(1, 2);
 // 1.5

@@ -7,7 +7,7 @@ math.variance(...n);
 ```
 
 ```javascript
-const math = require('extra-math');
+const math = require("extra-math");
 
 math.variance(1, 2);
 // 0.25

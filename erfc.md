@@ -7,7 +7,7 @@ math.erfc(n);
 ```
 
 ```javascript
-const math = require('extra-math');
+const math = require("extra-math");
 
 math.erfc(0);
 // 0.9999999999999999

@@ -7,7 +7,7 @@ math.gcd(...n);
 ```
 
 ```javascript
-const math = require('extra-math');
+const math = require("extra-math");
 
 math.gcd(6, 15);
 // 3

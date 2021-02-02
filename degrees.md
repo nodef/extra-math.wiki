@@ -7,7 +7,7 @@ math.degrees(x);
 ```
 
 ```javascript
-const math = require('extra-math');
+const math = require("extra-math");
 
 math.degrees(3);
 // 171.88733853924697

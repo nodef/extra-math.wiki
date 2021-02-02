@@ -7,7 +7,7 @@ math.product(...n);
 ```
 
 ```javascript
-const math = require('extra-math');
+const math = require("extra-math");
 
 math.product(1, 2);
 // 2

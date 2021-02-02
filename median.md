@@ -7,7 +7,7 @@ math.median(...n);
 ```
 
 ```javascript
-const math = require('extra-math');
+const math = require("extra-math");
 
 math.median(1, 7);
 // 4

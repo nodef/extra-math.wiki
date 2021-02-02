@@ -7,7 +7,7 @@ math.erf(n);
 ```
 
 ```javascript
-const math = require('extra-math');
+const math = require("extra-math");
 
 math.erf(0);
 // 9.999999717180685e-10

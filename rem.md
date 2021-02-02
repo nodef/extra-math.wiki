@@ -8,7 +8,7 @@ math.rem(x, y);
 ```
 
 ```javascript
-const math = require('extra-math');
+const math = require("extra-math");
 
 math.rem(1, 10);
 // 1

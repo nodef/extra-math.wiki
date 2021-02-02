@@ -7,7 +7,7 @@ math.multinomial(...k);
 ```
 
 ```javascript
-const math = require('extra-math');
+const math = require("extra-math");
 
 math.multinomial(1, 2);
 // 3

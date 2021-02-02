@@ -7,7 +7,7 @@ math.sum(...n);
 ```
 
 ```javascript
-const math = require('extra-math');
+const math = require("extra-math");
 
 math.sum(1, 2);
 // 3

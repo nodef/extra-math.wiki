@@ -7,7 +7,7 @@ math.modes(...n);
 ```
 
 ```javascript
-const math = require('extra-math');
+const math = require("extra-math");
 
 math.modes(1, 2);
 // [1, 2]

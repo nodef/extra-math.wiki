@@ -7,7 +7,7 @@ math.radians(x);
 ```
 
 ```javascript
-const math = require('extra-math');
+const math = require("extra-math");
 
 math.radians(180);
 // 3.141592653589793

@@ -8,7 +8,7 @@ math.mod(x, y);
 ```
 
 ```javascript
-const math = require('extra-math');
+const math = require("extra-math");
 
 math.mod(1, 10);
 // 1

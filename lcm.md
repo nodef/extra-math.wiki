@@ -7,7 +7,7 @@ math.lcm(...n);
 ```
 
 ```javascript
-const math = require('extra-math');
+const math = require("extra-math");
 
 math.lcm(2, 3);
 // 6

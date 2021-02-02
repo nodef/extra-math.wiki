@@ -8,7 +8,7 @@ math.binomial(n, k);
 ```
 
 ```javascript
-const math = require('extra-math');
+const math = require("extra-math");
 
 math.binomial(4, 1);
 // 4
