@@ -10,6 +10,8 @@ Gives ways to put n objects in m bins (n=sum(ki)).
 
 > Similar: [binomial], [multinomial].
 
+<br>
+
 ```javascript
 math.multinomial(k);
 // k: objects per bin (ki)
@@ -28,7 +30,11 @@ math.multinomial(1, 2, 3, 4);
 // 12600
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Multinomial theorem](https://en.wikipedia.org/wiki/Multinomial_theorem)
 

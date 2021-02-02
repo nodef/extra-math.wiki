@@ -10,6 +10,8 @@ Gets remainder of x/y with sign of y (floored division).
 
 > Similar: [rem], [mod], [modp].
 
+<br>
+
 ```javascript
 math.mod(x, y);
 // x: dividend
@@ -29,7 +31,11 @@ math.mod(1, -10);
 // -9
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Modulo operation](https://en.wikipedia.org/wiki/Modulo_operation)
 

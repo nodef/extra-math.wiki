@@ -10,6 +10,8 @@ Gives average of numbers.
 
 > Similar: [mean], [median], [modes], [variance], [range].
 
+<br>
+
 ```javascript
 math.mean(n);
 // n: a list of numbers

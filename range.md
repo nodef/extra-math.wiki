@@ -10,6 +10,8 @@ Gives the difference between the largest and smallest values.
 
 > Similar: [mean], [median], [modes], [variance], [range].
 
+<br>
+
 ```javascript
 math.range(n);
 // n: a list of numbers
@@ -28,7 +30,11 @@ math.range(1, 7, 8, 6);
 // 7
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Range (statistics)](https://en.wikipedia.org/wiki/Range_(statistics))
 

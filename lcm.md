@@ -10,6 +10,8 @@ Gives least common multiple of numbers.
 
 > Similar: [gcd], [lcm].
 
+<br>
+
 ```javascript
 math.lcm(n);
 // n: a list of numbers

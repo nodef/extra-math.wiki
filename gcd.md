@@ -10,6 +10,8 @@ Gives greatest common divisor of numbers.
 
 > Similar: [gcd], [lcm].
 
+<br>
+
 ```javascript
 math.gcd(n);
 // n: a list of numbers
@@ -28,7 +30,11 @@ math.gcd(6, 15, 20);
 // 1
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Fastest way to compute the greatest common divisor](https://lemire.me/blog/2013/12/26/fastest-way-to-compute-the-greatest-common-divisor/)
 

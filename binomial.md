@@ -10,6 +10,8 @@ Gives ways to choose k elements from a set of n elements.
 
 > Similar: [binomial], [multinomial].
 
+<br>
+
 ```javascript
 math.binomial(n, k);
 // n: elements in source set
@@ -29,7 +31,11 @@ math.binomial(4, 3);
 // 4
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [alawatthe/MathLib binomial.ts](https://github.com/alawatthe/MathLib/blob/master/src/Functn/functions/binomial.ts)
 - [Binomial coefficient](https://en.wikipedia.org/wiki/Binomial_coefficient)

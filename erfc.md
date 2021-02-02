@@ -10,6 +10,8 @@ Gives complementary error function value of number (approximation).
 
 > Similar: [erf], [erfc].
 
+<br>
+
 ```javascript
 math.erfc(n);
 // n: a number
@@ -28,7 +30,11 @@ math.erfc(1);
 // 0.1572992070502851
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [AndreasMadsen/mathfn erfc.js](https://github.com/AndreasMadsen/mathfn/blob/master/functions/erf.js)
 - [timbre stats](http://pydoc.net/Python/timbre/1.0.0/timbre.stats/)

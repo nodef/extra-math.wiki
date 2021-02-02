@@ -10,6 +10,8 @@ Gives the mean of squared deviation of numbers from its mean.
 
 > Similar: [mean], [median], [modes], [variance], [range].
 
+<br>
+
 ```javascript
 math.variance(n);
 // n: a list of numbers
@@ -28,7 +30,11 @@ math.variance(1, 2, 3, 4);
 // 1.25
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Variance](https://en.wikipedia.org/wiki/Variance)
 

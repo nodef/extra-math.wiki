@@ -10,6 +10,8 @@ Gets remainder of x/y with +ve sign (euclidean division).
 
 > Similar: [rem], [mod], [modp].
 
+<br>
+
 ```javascript
 math.modp(x, y);
 // x: dividend
@@ -29,7 +31,11 @@ math.modp(1, -10);
 // 1
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Modulo operation](https://en.wikipedia.org/wiki/Modulo_operation)
 

@@ -10,6 +10,8 @@ Gives error function value of number (approximation).
 
 > Similar: [erf], [erfc].
 
+<br>
+
 ```javascript
 math.erf(n);
 // n: a number
@@ -28,7 +30,11 @@ math.erf(1);
 // 0.8427006897475899
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [AndreasMadsen/mathfn erf.js](https://github.com/AndreasMadsen/mathfn/blob/master/functions/erf.js)
 - [Stand-alone C++ implementation of the error function erf(x)](http://www.johndcook.com/cpp_erf.html)

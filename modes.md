@@ -10,6 +10,8 @@ Gives the values that appear most often.
 
 > Similar: [mean], [median], [modes], [variance], [range].
 
+<br>
+
 ```javascript
 math.modes(n);
 // n: a list of numbers
@@ -28,7 +30,11 @@ math.modes(1, 2, 2, 3, 3);
 // [2, 3]
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Mode (statistics)](https://en.wikipedia.org/wiki/Mode_(statistics))
 

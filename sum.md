@@ -10,6 +10,8 @@ Gives sum of numbers (Σ).
 
 > Similar: [sum], [product].
 
+<br>
+
 ```javascript
 math.sum(n);
 // n: a list of numbers

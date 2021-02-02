@@ -10,6 +10,8 @@ Gives product of numbers (∏).
 
 > Similar: [sum], [product].
 
+<br>
+
 ```javascript
 math.product(n);
 // n: a list of numbers
