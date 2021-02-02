@@ -1,4 +1,5 @@
 Gives product of numbers (∏). [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Similar: [sum], [product].
 
 ```javascript

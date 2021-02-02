@@ -1,4 +1,5 @@
 Gives error function value of number (approximation). [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Similar: [erf], [erfc].
 
 ```javascript

@@ -1,4 +1,5 @@
 Gives ways to choose k elements from a set of n elements. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Similar: [binomial], [multinomial].
 
 ```javascript

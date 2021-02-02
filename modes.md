@@ -1,4 +1,5 @@
 Gives the values that appear most often. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Similar: [mean], [median], [modes], [variance], [range].
 
 ```javascript

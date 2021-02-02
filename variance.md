@@ -1,4 +1,5 @@
 Gives the mean of squared deviation of numbers from its mean. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Similar: [mean], [median], [modes], [variance], [range].
 
 ```javascript

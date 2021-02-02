@@ -1,4 +1,5 @@
 Gives sum of numbers (Σ). [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Similar: [sum], [product].
 
 ```javascript

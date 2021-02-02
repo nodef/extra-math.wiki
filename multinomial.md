@@ -1,4 +1,5 @@
 Gives ways to put n objects in m bins (n=sum(ki)). [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Similar: [binomial], [multinomial].
 
 ```javascript

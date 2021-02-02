@@ -1,4 +1,5 @@
 Gives the difference between the largest and smallest values. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Similar: [mean], [median], [modes], [variance], [range].
 
 ```javascript

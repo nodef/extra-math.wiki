@@ -1,4 +1,5 @@
 Gives greatest common divisor of numbers. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Similar: [gcd], [lcm].
 
 ```javascript

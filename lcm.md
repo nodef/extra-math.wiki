@@ -1,4 +1,5 @@
 Gives least common multiple of numbers. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+
 > Similar: [gcd], [lcm].
 
 ```javascript
