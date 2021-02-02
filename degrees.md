@@ -1,4 +1,4 @@
-Converts radians to degrees.
+Convert radians to degrees.
 [:package:](https://www.npmjs.com/package/@extra-math/degrees)
 [:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-math)
 [:running:](https://npm.runkit.com/@extra-math/degrees)

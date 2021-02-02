@@ -1,4 +1,4 @@
-Gives error function value of number (approximation).
+Get error function value of number (approximation).
 [:package:](https://www.npmjs.com/package/@extra-math/erf)
 [:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-math)
 [:running:](https://npm.runkit.com/@extra-math/erf)

@@ -1,4 +1,4 @@
-Gives the mean of squared deviation of numbers from its mean.
+Get the mean of squared deviation of numbers from its mean.
 [:package:](https://www.npmjs.com/package/@extra-math/variance)
 [:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-math)
 [:running:](https://npm.runkit.com/@extra-math/variance)

@@ -1,4 +1,4 @@
-Gets remainder of x/y with +ve sign (euclidean division).
+Get remainder of x/y with +ve sign (euclidean division).
 [:package:](https://www.npmjs.com/package/@extra-math/modp)
 [:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-math)
 [:running:](https://npm.runkit.com/@extra-math/modp)

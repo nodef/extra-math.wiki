@@ -1,4 +1,4 @@
-Gives ways to choose k elements from a set of n elements.
+Get ways to choose k elements from a set of n elements.
 [:package:](https://www.npmjs.com/package/@extra-math/binomial)
 [:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-math)
 [:running:](https://npm.runkit.com/@extra-math/binomial)

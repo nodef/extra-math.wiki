@@ -1,4 +1,4 @@
-Gives the values that appear most often.
+Get the values that appear most often.
 [:package:](https://www.npmjs.com/package/@extra-math/modes)
 [:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-math)
 [:running:](https://npm.runkit.com/@extra-math/modes)
