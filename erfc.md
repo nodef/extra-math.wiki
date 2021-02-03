@@ -1,4 +1,4 @@
-Get complementary error function value of number (approximation).
+Finds complementary error function value of number (approximation).
 [:package:](https://www.npmjs.com/package/@extra-math/erfc)
 [:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-math)
 [:running:](https://npm.runkit.com/@extra-math/erfc)

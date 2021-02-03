@@ -1,4 +1,4 @@
-Get the value separating the higher and lower halves of numbers.
+Finds the value separating the higher and lower halves of numbers.
 [:package:](https://www.npmjs.com/package/@extra-math/median)
 [:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-math)
 [:running:](https://npm.runkit.com/@extra-math/median)

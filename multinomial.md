@@ -1,4 +1,4 @@
-Get ways to put n objects in m bins (n=sum(ki)).
+Finds ways to put n objects in m bins (n=sum(ki)).
 [:package:](https://www.npmjs.com/package/@extra-math/multinomial)
 [:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-math)
 [:running:](https://npm.runkit.com/@extra-math/multinomial)

@@ -1,4 +1,4 @@
-Get least common multiple of numbers.
+Finds least common multiple of numbers.
 [:package:](https://www.npmjs.com/package/@extra-math/lcm)
 [:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-math)
 [:running:](https://npm.runkit.com/@extra-math/lcm)

@@ -1,4 +1,4 @@
-Get sum of numbers (Σ).
+Finds sum of numbers (Σ).
 [:package:](https://www.npmjs.com/package/@extra-math/sum)
 [:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-math)
 [:running:](https://npm.runkit.com/@extra-math/sum)

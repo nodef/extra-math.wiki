@@ -1,4 +1,4 @@
-Get the difference between the largest and smallest values.
+Finds the difference between the largest and smallest values.
 [:package:](https://www.npmjs.com/package/@extra-math/range)
 [:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-math)
 [:running:](https://npm.runkit.com/@extra-math/range)

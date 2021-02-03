@@ -1,4 +1,4 @@
-Get product of numbers (∏).
+Finds product of numbers (∏).
 [:package:](https://www.npmjs.com/package/@extra-math/product)
 [:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-math)
 [:running:](https://npm.runkit.com/@extra-math/product)
