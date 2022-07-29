@@ -1,12 +1,4 @@
 Finds the mean of squared deviation of numbers from its mean.
-[:package:](https://www.npmjs.com/package/@extra-math/variance)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-math)
-[:running:](https://npm.runkit.com/@extra-math/variance)
-[:vhs:](https://asciinema.org/a/337197)
-[:moon:](https://www.npmjs.com/package/@extra-math/variance.min)
-[:scroll:](https://unpkg.com/@extra-math/variance/)
-[:newspaper:](https://nodef.github.io/extra-math/)
-[:blue_book:](https://github.com/nodef/extra-math/wiki/)
 
 > Similar: [mean], [median], [modes], [variance], [range].
 
@@ -37,6 +29,7 @@ math.variance(1, 2, 3, 4);
 ## References
 
 - [Variance](https://en.wikipedia.org/wiki/Variance)
+
 
 [mean]: https://github.com/nodef/extra-math/wiki/mean
 [median]: https://github.com/nodef/extra-math/wiki/median

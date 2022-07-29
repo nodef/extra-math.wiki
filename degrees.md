@@ -1,12 +1,4 @@
 Converts radians to degrees.
-[:package:](https://www.npmjs.com/package/@extra-math/degrees)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-math)
-[:running:](https://npm.runkit.com/@extra-math/degrees)
-[:vhs:](https://asciinema.org/a/337181)
-[:moon:](https://www.npmjs.com/package/@extra-math/degrees.min)
-[:scroll:](https://unpkg.com/@extra-math/degrees/)
-[:newspaper:](https://nodef.github.io/extra-math/)
-[:blue_book:](https://github.com/nodef/extra-math/wiki/)
 
 > Similar: [radians], [degrees].
 
@@ -34,6 +26,7 @@ math.degrees(1);
 ## References
 
 - [degrees(): Processing](https://processing.org/reference/degrees_.html)
+
 
 [radians]: https://github.com/nodef/extra-math/wiki/radians
 [degrees]: https://github.com/nodef/extra-math/wiki/degrees

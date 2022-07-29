@@ -1,12 +1,4 @@
 Finds the value separating the higher and lower halves of numbers.
-[:package:](https://www.npmjs.com/package/@extra-math/median)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-math)
-[:running:](https://npm.runkit.com/@extra-math/median)
-[:vhs:](https://asciinema.org/a/337187)
-[:moon:](https://www.npmjs.com/package/@extra-math/median.min)
-[:scroll:](https://unpkg.com/@extra-math/median/)
-[:newspaper:](https://nodef.github.io/extra-math/)
-[:blue_book:](https://github.com/nodef/extra-math/wiki/)
 
 > Similar: [mean], [median], [modes], [variance], [range].
 
@@ -38,6 +30,7 @@ math.median(1, 7, 8, 10);
 
 - [Calculating median - javascript @jdmdevdotnet](https://stackoverflow.com/questions/45309447/calculating-median-javascript)
 - [Median](https://en.wikipedia.org/wiki/Median)
+
 
 [mean]: https://github.com/nodef/extra-math/wiki/mean
 [median]: https://github.com/nodef/extra-math/wiki/median

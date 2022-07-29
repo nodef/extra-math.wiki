@@ -1,12 +1,4 @@
 Finds average of numbers.
-[:package:](https://www.npmjs.com/package/@extra-math/mean)
-[:smiley_cat:](https://github.com/orgs/nodef/packages?repo_name=extra-math)
-[:running:](https://npm.runkit.com/@extra-math/mean)
-[:vhs:](https://asciinema.org/a/337186)
-[:moon:](https://www.npmjs.com/package/@extra-math/mean.min)
-[:scroll:](https://unpkg.com/@extra-math/mean/)
-[:newspaper:](https://nodef.github.io/extra-math/)
-[:blue_book:](https://github.com/nodef/extra-math/wiki/)
 
 > Similar: [mean], [median], [modes], [variance], [range].
 
@@ -29,6 +21,7 @@ math.mean(1, 2, 3);
 math.mean(1, 2, 3, 4);
 // 2.5
 ```
+
 
 [mean]: https://github.com/nodef/extra-math/wiki/mean
 [median]: https://github.com/nodef/extra-math/wiki/median
