@@ -1,11 +1,11 @@
-Finds remainder of x/y with sign of y (floored division).
+Find the remainder of x/y with sign of y (floored division).
 
 > Similar: [rem], [mod], [modp].
 
 <br>
 
 ```javascript
-mod(x, y);
+function mod(x, y)
 // x: dividend
 // y: divisor
 ```

@@ -1,12 +1,12 @@
-Finds ways to put n objects in m bins (n=sum(ki)).
+Find the number of ways to put n objects in m bins (n=sum(kᵢ)).
 
 > Similar: [binomial], [multinomial].
 
 <br>
 
 ```javascript
-multinomial(...k);
-// k: objects per bin (ki)
+function multinomial(...ks)
+// ks: objects per bin (kᵢ)
 ```
 
 <br>
@@ -31,7 +31,7 @@ multinomial(1, 2, 3, 4);
 
 ## References
 
-- [Multinomial theorem: Wikipedia](https://en.wikipedia.org/wiki/Multinomial_theorem)
+- [Multinomial distribution: Wikipedia](https://en.wikipedia.org/wiki/Multinomial_distribution)
 
 
 [binomial]: https://github.com/nodef/extra-math/wiki/binomial

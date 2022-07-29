@@ -1,12 +1,12 @@
-Finds the values that appear most often.
+Find the values that appear most often.
 
 > Similar: [mean], [median], [modes], [variance], [range].
 
 <br>
 
 ```javascript
-modes(...n);
-// n: a list of numbers
+function modes(...xs)
+// xs: a list of numbers
 ```
 
 <br>
@@ -31,7 +31,7 @@ modes(1, 2, 2, 3, 3);
 
 ## References
 
-- [Mode (statistics)](https://en.wikipedia.org/wiki/Mode_(statistics))
+- [Mode (statistics): Wikipedia](https://en.wikipedia.org/wiki/Mode_(statistics))
 
 
 [mean]: https://github.com/nodef/extra-math/wiki/mean

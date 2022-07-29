@@ -1,11 +1,11 @@
-Converts radians to degrees.
+Convert radians to degrees.
 
 > Similar: [radians], [degrees].
 
 <br>
 
 ```javascript
-degrees(x);
+function degrees(x)
 // x: radians
 ```
 
@@ -28,7 +28,7 @@ degrees(1);
 
 ## References
 
-- [degrees(): Processing](https://processing.org/reference/degrees_.html)
+- [degrees(): Processing reference](https://processing.org/reference/degrees_.html)
 
 
 [radians]: https://github.com/nodef/extra-math/wiki/radians

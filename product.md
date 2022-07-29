@@ -1,12 +1,12 @@
-Finds product of numbers (∏).
+Find the product of numbers (∏).
 
 > Similar: [sum], [product].
 
 <br>
 
 ```javascript
-product(...n);
-// n: a list of numbers
+function product(...xs)
+// xs: a list of numbers
 ```
 
 <br>

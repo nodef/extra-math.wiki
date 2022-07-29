@@ -1,12 +1,12 @@
-Finds sum of numbers (Σ).
+Find the sum of numbers (Σ).
 
 > Similar: [sum], [product].
 
 <br>
 
 ```javascript
-sum(...n);
-// n: a list of numbers
+function sum(...xs)
+// xs: a list of numbers
 ```
 
 <br>

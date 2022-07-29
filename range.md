@@ -1,12 +1,12 @@
-Finds the difference between the largest and smallest values.
+Find the difference between the largest and smallest values.
 
 > Similar: [mean], [median], [modes], [variance], [range].
 
 <br>
 
 ```javascript
-range(...n);
-// n: a list of numbers
+function range(...xs)
+// xs: a list of numbers
 ```
 
 <br>
@@ -31,7 +31,7 @@ range(1, 7, 8, 6);
 
 ## References
 
-- [Range (statistics)](https://en.wikipedia.org/wiki/Range_(statistics))
+- [Range (statistics): Wikipedia](https://en.wikipedia.org/wiki/Range_(statistics))
 
 
 [mean]: https://github.com/nodef/extra-math/wiki/mean

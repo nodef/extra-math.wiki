@@ -1,12 +1,12 @@
-Finds average of numbers.
+Find the average of numbers.
 
 > Similar: [mean], [median], [modes], [variance], [range].
 
 <br>
 
 ```javascript
-mean(...n);
-// n: a list of numbers
+function mean(...xs)
+// xs: a list of numbers
 ```
 
 <br>

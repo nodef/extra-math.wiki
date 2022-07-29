@@ -1,12 +1,12 @@
-Finds error function value of number (approximation).
+Find error function value of number (approximation).
 
 > Similar: [erf], [erfc].
 
 <br>
 
 ```javascript
-erf(n);
-// n: a number
+function erf(x)
+// x: a number
 ```
 
 <br>

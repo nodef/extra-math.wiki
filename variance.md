@@ -1,12 +1,12 @@
-Finds the mean of squared deviation of numbers from its mean.
+Find the mean of squared deviation of numbers from its mean.
 
 > Similar: [mean], [median], [modes], [variance], [range].
 
 <br>
 
 ```javascript
-variance(...n);
-// n: a list of numbers
+function variance(...xs)
+// xs: a list of numbers
 ```
 
 <br>
@@ -31,7 +31,7 @@ variance(1, 2, 3, 4);
 
 ## References
 
-- [Variance](https://en.wikipedia.org/wiki/Variance)
+- [Variance: Wikipedia](https://en.wikipedia.org/wiki/Variance)
 
 
 [mean]: https://github.com/nodef/extra-math/wiki/mean

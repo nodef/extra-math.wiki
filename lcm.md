@@ -1,12 +1,12 @@
-Finds least common multiple of numbers.
+Find the least common multiple of numbers.
 
 > Similar: [gcd], [lcm].
 
 <br>
 
 ```javascript
-lcm(...n);
-// n: a list of numbers
+function lcm(...xs)
+// xs: a list of numbers
 ```
 
 <br>

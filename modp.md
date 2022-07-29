@@ -1,11 +1,11 @@
-Finds remainder of x/y with +ve sign (euclidean division).
+Find the remainder of x/y with +ve sign (euclidean division).
 
 > Similar: [rem], [mod], [modp].
 
 <br>
 
 ```javascript
-modp(x, y);
+function modp(x, y)
 // x: dividend
 // y: divisor
 ```

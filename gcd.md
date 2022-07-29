@@ -1,12 +1,12 @@
-Finds greatest common divisor of numbers.
+Find the greatest common divisor of numbers.
 
 > Similar: [gcd], [lcm].
 
 <br>
 
 ```javascript
-gcd(...n);
-// n: a list of numbers
+function gcd(...xs)
+// xs: a list of numbers
 ```
 
 <br>

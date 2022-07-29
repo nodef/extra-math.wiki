@@ -1,11 +1,11 @@
-Finds remainder of x/y with sign of x (truncated division).
+Find the remainder of x/y with sign of x (truncated division).
 
 > Similar: [rem], [mod], [modp].
 
 <br>
 
 ```javascript
-rem(x, y);
+function rem(x, y)
 // x: dividend
 // y: divisor
 ```

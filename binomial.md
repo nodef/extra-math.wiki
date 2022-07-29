@@ -1,11 +1,11 @@
-Finds ways to choose k elements from a set of n elements.
+Find the number of ways to choose k elements from a set of n elements.
 
 > Similar: [binomial], [multinomial].
 
 <br>
 
 ```javascript
-binomial(n, k);
+function binomial(n, k)
 // n: elements in source set
 // k: elements in choose set
 ```

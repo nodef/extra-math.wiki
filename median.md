@@ -1,12 +1,12 @@
-Finds the value separating the higher and lower halves of numbers.
+Find the value separating the higher and lower halves of numbers.
 
 > Similar: [mean], [median], [modes], [variance], [range].
 
 <br>
 
 ```javascript
-median(...n);
-// n: a list of numbers
+function median(...xs)
+// xs: a list of numbers
 ```
 
 <br>
@@ -32,7 +32,7 @@ median(1, 7, 8, 10);
 ## References
 
 - [Calculating median - javascript @jdmdevdotnet](https://stackoverflow.com/questions/45309447/calculating-median-javascript)
-- [Median](https://en.wikipedia.org/wiki/Median)
+- [Median: Wikipedia](https://en.wikipedia.org/wiki/Median)
 
 
 [mean]: https://github.com/nodef/extra-math/wiki/mean

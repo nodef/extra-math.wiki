@@ -1,12 +1,12 @@
-Finds complementary error function value of number (approximation).
+Find the complementary error function value of number (approximation).
 
 > Similar: [erf], [erfc].
 
 <br>
 
 ```javascript
-erfc(n);
-// n: a number
+function erfc(x)
+// x: a number
 ```
 
 <br>
