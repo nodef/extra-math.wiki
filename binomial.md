@@ -5,21 +5,21 @@ Finds ways to choose k elements from a set of n elements.
 <br>
 
 ```javascript
-math.binomial(n, k);
+binomial(n, k);
 // n: elements in source set
 // k: elements in choose set
 ```
 
 ```javascript
-const math = require("extra-math");
+const {binomial} = require('extra-math');
 
-math.binomial(4, 1);
+binomial(4, 1);
 // 4
 
-math.binomial(4, 2);
+binomial(4, 2);
 // 6
 
-math.binomial(4, 3);
+binomial(4, 3);
 // 4
 ```
 

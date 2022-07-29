@@ -5,20 +5,20 @@ Finds the values that appear most often.
 <br>
 
 ```javascript
-math.modes(...n);
+modes(...n);
 // n: a list of numbers
 ```
 
 ```javascript
-const math = require("extra-math");
+const {modes} = require('extra-math');
 
-math.modes(1, 2);
+modes(1, 2);
 // [1, 2]
 
-math.modes(1, 2, 2);
+modes(1, 2, 2);
 // [2]
 
-math.modes(1, 2, 2, 3, 3);
+modes(1, 2, 2, 3, 3);
 // [2, 3]
 ```
 

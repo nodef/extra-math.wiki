@@ -5,20 +5,20 @@ Finds complementary error function value of number (approximation).
 <br>
 
 ```javascript
-math.erfc(n);
+erfc(n);
 // n: a number
 ```
 
 ```javascript
-const math = require("extra-math");
+const {erfc} = require('extra-math');
 
-math.erfc(0);
+erfc(0);
 // 0.9999999999999999
 
-math.erfc(0.1);
+erfc(0.1);
 // 0.887537083981715
 
-math.erfc(1);
+erfc(1);
 // 0.1572992070502851
 ```
 

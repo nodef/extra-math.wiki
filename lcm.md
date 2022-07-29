@@ -5,20 +5,20 @@ Finds least common multiple of numbers.
 <br>
 
 ```javascript
-math.lcm(...n);
+lcm(...n);
 // n: a list of numbers
 ```
 
 ```javascript
-const math = require("extra-math");
+const {lcm} = require('extra-math');
 
-math.lcm(2, 3);
+lcm(2, 3);
 // 6
 
-math.lcm(2, 3, 4);
+lcm(2, 3, 4);
 // 12
 
-math.lcm(2, 3, 4, 5);
+lcm(2, 3, 4, 5);
 // 60
 ```
 

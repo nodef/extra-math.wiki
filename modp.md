@@ -5,21 +5,21 @@ Finds remainder of x/y with +ve sign (euclidean division).
 <br>
 
 ```javascript
-math.modp(x, y);
+modp(x, y);
 // x: dividend
 // y: divisor
 ```
 
 ```javascript
-const math = require("extra-math");
+const {modp} = require('extra-math');
 
-math.modp(1, 10);
+modp(1, 10);
 // 1
 
-math.modp(-1, 10);
+modp(-1, 10);
 // 9
 
-math.modp(1, -10);
+modp(1, -10);
 // 1
 ```
 

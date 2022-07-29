@@ -5,20 +5,20 @@ Finds the value separating the higher and lower halves of numbers.
 <br>
 
 ```javascript
-math.median(...n);
+median(...n);
 // n: a list of numbers
 ```
 
 ```javascript
-const math = require("extra-math");
+const {median} = require('extra-math');
 
-math.median(1, 7);
+median(1, 7);
 // 4
 
-math.median(1, 7, 8);
+median(1, 7, 8);
 // 7
 
-math.median(1, 7, 8, 10);
+median(1, 7, 8, 10);
 // 7.5
 ```
 

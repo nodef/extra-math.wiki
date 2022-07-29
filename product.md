@@ -5,20 +5,20 @@ Finds product of numbers (∏).
 <br>
 
 ```javascript
-math.product(...n);
+product(...n);
 // n: a list of numbers
 ```
 
 ```javascript
-const math = require("extra-math");
+const {product} = require('extra-math');
 
-math.product(1, 2);
+product(1, 2);
 // 2
 
-math.product(1, 2, 3);
+product(1, 2, 3);
 // 6
 
-math.product(1, 2, 3, 4);
+product(1, 2, 3, 4);
 // 24
 ```
 

@@ -5,20 +5,20 @@ Finds sum of numbers (Σ).
 <br>
 
 ```javascript
-math.sum(...n);
+sum(...n);
 // n: a list of numbers
 ```
 
 ```javascript
-const math = require("extra-math");
+const {sum} = require('extra-math');
 
-math.sum(1, 2);
+sum(1, 2);
 // 3
 
-math.sum(1, 2, 3);
+sum(1, 2, 3);
 // 6
 
-math.sum(1, 2, 3, 4);
+sum(1, 2, 3, 4);
 // 10
 ```
 

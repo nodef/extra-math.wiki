@@ -5,17 +5,17 @@ Converts degrees to radians.
 <br>
 
 ```javascript
-math.radians(x);
+radians(x);
 // x: degrees
 ```
 
 ```javascript
-const math = require("extra-math");
+const {radians} = require('extra-math');
 
-math.radians(180);
+radians(180);
 // 3.141592653589793
 
-math.radians(60);
+radians(60);
 // 1.0471975511965976
 ```
 

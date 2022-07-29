@@ -5,20 +5,20 @@ Finds ways to put n objects in m bins (n=sum(ki)).
 <br>
 
 ```javascript
-math.multinomial(...k);
+multinomial(...k);
 // k: objects per bin (ki)
 ```
 
 ```javascript
-const math = require("extra-math");
+const {multinomial} = require('extra-math');
 
-math.multinomial(1, 2);
+multinomial(1, 2);
 // 3
 
-math.multinomial(1, 2, 3);
+multinomial(1, 2, 3);
 // 60
 
-math.multinomial(1, 2, 3, 4);
+multinomial(1, 2, 3, 4);
 // 12600
 ```
 

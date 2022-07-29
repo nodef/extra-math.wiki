@@ -5,20 +5,20 @@ Finds the difference between the largest and smallest values.
 <br>
 
 ```javascript
-math.range(...n);
+range(...n);
 // n: a list of numbers
 ```
 
 ```javascript
-const math = require("extra-math");
+const {range} = require('extra-math');
 
-math.range(1, 7);
+range(1, 7);
 // 6
 
-math.range(1, 7, 6);
+range(1, 7, 6);
 // 6
 
-math.range(1, 7, 8, 6);
+range(1, 7, 8, 6);
 // 7
 ```
 

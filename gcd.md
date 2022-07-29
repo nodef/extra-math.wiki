@@ -5,20 +5,20 @@ Finds greatest common divisor of numbers.
 <br>
 
 ```javascript
-math.gcd(...n);
+gcd(...n);
 // n: a list of numbers
 ```
 
 ```javascript
-const math = require("extra-math");
+const {gcd} = require('extra-math');
 
-math.gcd(6, 15);
+gcd(6, 15);
 // 3
 
-math.gcd(6, 15, 21);
+gcd(6, 15, 21);
 // 3
 
-math.gcd(6, 15, 20);
+gcd(6, 15, 20);
 // 1
 ```
 

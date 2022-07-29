@@ -5,20 +5,20 @@ Finds average of numbers.
 <br>
 
 ```javascript
-math.mean(...n);
+mean(...n);
 // n: a list of numbers
 ```
 
 ```javascript
-const math = require("extra-math");
+const {mean} = require('extra-math');
 
-math.mean(1, 2);
+mean(1, 2);
 // 1.5
 
-math.mean(1, 2, 3);
+mean(1, 2, 3);
 // 2
 
-math.mean(1, 2, 3, 4);
+mean(1, 2, 3, 4);
 // 2.5
 ```
 

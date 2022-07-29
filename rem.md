@@ -5,21 +5,21 @@ Finds remainder of x/y with sign of x (truncated division).
 <br>
 
 ```javascript
-math.rem(x, y);
+rem(x, y);
 // x: dividend
 // y: divisor
 ```
 
 ```javascript
-const math = require("extra-math");
+const {rem} = require('extra-math');
 
-math.rem(1, 10);
+rem(1, 10);
 // 1
 
-math.rem(-1, 10);
+rem(-1, 10);
 // -1
 
-math.rem(1, -10);
+rem(1, -10);
 // 1
 ```
 

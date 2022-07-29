@@ -5,20 +5,20 @@ Finds the mean of squared deviation of numbers from its mean.
 <br>
 
 ```javascript
-math.variance(...n);
+variance(...n);
 // n: a list of numbers
 ```
 
 ```javascript
-const math = require("extra-math");
+const {variance} = require('extra-math');
 
-math.variance(1, 2);
+variance(1, 2);
 // 0.25
 
-math.variance(1, 2, 3);
+variance(1, 2, 3);
 // 0.6666666666666666
 
-math.variance(1, 2, 3, 4);
+variance(1, 2, 3, 4);
 // 1.25
 ```
 
