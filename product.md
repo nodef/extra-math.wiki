@@ -9,17 +9,20 @@ product(...n);
 // n: a list of numbers
 ```
 
+<br>
+
 ```javascript
 const {product} = require('extra-math');
 
+
 product(1, 2);
-// 2
+// → 2
 
 product(1, 2, 3);
-// 6
+// → 6
 
 product(1, 2, 3, 4);
-// 24
+// → 24
 ```
 
 

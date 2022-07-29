@@ -9,14 +9,17 @@ degrees(x);
 // x: radians
 ```
 
+<br>
+
 ```javascript
 const {degrees} = require('extra-math');
 
+
 degrees(3);
-// 171.88733853924697
+// → 171.88733853924697
 
 degrees(1);
-// 57.29577951308232
+// → 57.29577951308232
 ```
 
 <br>

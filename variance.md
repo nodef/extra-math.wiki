@@ -9,17 +9,20 @@ variance(...n);
 // n: a list of numbers
 ```
 
+<br>
+
 ```javascript
 const {variance} = require('extra-math');
 
+
 variance(1, 2);
-// 0.25
+// → 0.25
 
 variance(1, 2, 3);
-// 0.6666666666666666
+// → 0.6666666666666666
 
 variance(1, 2, 3, 4);
-// 1.25
+// → 1.25
 ```
 
 <br>

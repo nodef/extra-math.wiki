@@ -9,17 +9,20 @@ mean(...n);
 // n: a list of numbers
 ```
 
+<br>
+
 ```javascript
 const {mean} = require('extra-math');
 
+
 mean(1, 2);
-// 1.5
+// → 1.5
 
 mean(1, 2, 3);
-// 2
+// → 2
 
 mean(1, 2, 3, 4);
-// 2.5
+// → 2.5
 ```
 
 

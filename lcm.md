@@ -9,18 +9,29 @@ lcm(...n);
 // n: a list of numbers
 ```
 
+<br>
+
 ```javascript
 const {lcm} = require('extra-math');
 
+
 lcm(2, 3);
-// 6
+// → 6
 
 lcm(2, 3, 4);
-// 12
+// → 12
 
 lcm(2, 3, 4, 5);
-// 60
+// → 60
 ```
+
+<br>
+<br>
+
+
+## References
+
+- [Least common multiple: Wikipedia](https://en.wikipedia.org/wiki/Least_common_multiple)
 
 
 [gcd]: https://github.com/nodef/extra-math/wiki/gcd

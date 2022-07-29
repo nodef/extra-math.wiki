@@ -9,17 +9,20 @@ multinomial(...k);
 // k: objects per bin (ki)
 ```
 
+<br>
+
 ```javascript
 const {multinomial} = require('extra-math');
 
+
 multinomial(1, 2);
-// 3
+// → 3
 
 multinomial(1, 2, 3);
-// 60
+// → 60
 
 multinomial(1, 2, 3, 4);
-// 12600
+// → 12600
 ```
 
 <br>
@@ -28,7 +31,7 @@ multinomial(1, 2, 3, 4);
 
 ## References
 
-- [Multinomial theorem](https://en.wikipedia.org/wiki/Multinomial_theorem)
+- [Multinomial theorem: Wikipedia](https://en.wikipedia.org/wiki/Multinomial_theorem)
 
 
 [binomial]: https://github.com/nodef/extra-math/wiki/binomial

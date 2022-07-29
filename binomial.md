@@ -10,17 +10,20 @@ binomial(n, k);
 // k: elements in choose set
 ```
 
+<br>
+
 ```javascript
 const {binomial} = require('extra-math');
 
+
 binomial(4, 1);
-// 4
+// → 4
 
 binomial(4, 2);
-// 6
+// → 6
 
 binomial(4, 3);
-// 4
+// → 4
 ```
 
 <br>
@@ -30,7 +33,7 @@ binomial(4, 3);
 ## References
 
 - [alawatthe/MathLib binomial.ts](https://github.com/alawatthe/MathLib/blob/master/src/Functn/functions/binomial.ts)
-- [Binomial coefficient](https://en.wikipedia.org/wiki/Binomial_coefficient)
+- [Binomial coefficient: Wikipedia](https://en.wikipedia.org/wiki/Binomial_coefficient)
 
 
 [binomial]: https://github.com/nodef/extra-math/wiki/binomial

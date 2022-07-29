@@ -9,17 +9,20 @@ sum(...n);
 // n: a list of numbers
 ```
 
+<br>
+
 ```javascript
 const {sum} = require('extra-math');
 
+
 sum(1, 2);
-// 3
+// → 3
 
 sum(1, 2, 3);
-// 6
+// → 6
 
 sum(1, 2, 3, 4);
-// 10
+// → 10
 ```
 
 

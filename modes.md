@@ -9,17 +9,20 @@ modes(...n);
 // n: a list of numbers
 ```
 
+<br>
+
 ```javascript
 const {modes} = require('extra-math');
 
+
 modes(1, 2);
-// [1, 2]
+// → [1, 2]
 
 modes(1, 2, 2);
-// [2]
+// → [2]
 
 modes(1, 2, 2, 3, 3);
-// [2, 3]
+// → [2, 3]
 ```
 
 <br>

@@ -10,17 +10,20 @@ modp(x, y);
 // y: divisor
 ```
 
+<br>
+
 ```javascript
 const {modp} = require('extra-math');
 
+
 modp(1, 10);
-// 1
+// → 1
 
 modp(-1, 10);
-// 9
+// → 9
 
 modp(1, -10);
-// 1
+// → 1
 ```
 
 <br>
@@ -29,7 +32,7 @@ modp(1, -10);
 
 ## References
 
-- [Modulo operation](https://en.wikipedia.org/wiki/Modulo_operation)
+- [Modulo operation: Wikipedia](https://en.wikipedia.org/wiki/Modulo_operation)
 
 
 [rem]: https://github.com/nodef/extra-math/wiki/rem

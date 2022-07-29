@@ -9,17 +9,20 @@ median(...n);
 // n: a list of numbers
 ```
 
+<br>
+
 ```javascript
 const {median} = require('extra-math');
 
+
 median(1, 7);
-// 4
+// → 4
 
 median(1, 7, 8);
-// 7
+// → 7
 
 median(1, 7, 8, 10);
-// 7.5
+// → 7.5
 ```
 
 <br>

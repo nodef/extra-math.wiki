@@ -9,17 +9,20 @@ range(...n);
 // n: a list of numbers
 ```
 
+<br>
+
 ```javascript
 const {range} = require('extra-math');
 
+
 range(1, 7);
-// 6
+// → 6
 
 range(1, 7, 6);
-// 6
+// → 6
 
 range(1, 7, 8, 6);
-// 7
+// → 7
 ```
 
 <br>

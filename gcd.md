@@ -9,17 +9,20 @@ gcd(...n);
 // n: a list of numbers
 ```
 
+<br>
+
 ```javascript
 const {gcd} = require('extra-math');
 
+
 gcd(6, 15);
-// 3
+// → 3
 
 gcd(6, 15, 21);
-// 3
+// → 3
 
 gcd(6, 15, 20);
-// 1
+// → 1
 ```
 
 <br>
@@ -29,6 +32,7 @@ gcd(6, 15, 20);
 ## References
 
 - [Fastest way to compute the greatest common divisor](https://lemire.me/blog/2013/12/26/fastest-way-to-compute-the-greatest-common-divisor/)
+- [Euclidean algorithm: Wikipedia](https://en.wikipedia.org/wiki/Euclidean_algorithm)
 
 
 [gcd]: https://github.com/nodef/extra-math/wiki/gcd
