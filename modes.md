@@ -12,16 +12,16 @@ function modes(...xs)
 <br>
 
 ```javascript
-const {modes} = require('extra-math');
+const xmath = require('extra-math');
 
 
-modes(1, 2);
+xmath.modes(1, 2);
 // → [1, 2]
 
-modes(1, 2, 2);
+xmath.modes(1, 2, 2);
 // → [2]
 
-modes(1, 2, 2, 3, 3);
+xmath.modes(1, 2, 2, 3, 3);
 // → [2, 3]
 ```
 

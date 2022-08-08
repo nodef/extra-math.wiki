@@ -13,16 +13,16 @@ function modp(x, y)
 <br>
 
 ```javascript
-const {modp} = require('extra-math');
+const xmath = require('extra-math');
 
 
-modp(1, 10);
+xmath.modp(1, 10);
 // → 1
 
-modp(-1, 10);
+xmath.modp(-1, 10);
 // → 9
 
-modp(1, -10);
+xmath.modp(1, -10);
 // → 1
 ```
 

@@ -1,4 +1,4 @@
-Find the difference between the largest and smallest values.
+Find the smallest and largest values.
 
 > Similar: [mean], [median], [modes], [variance], [range].
 
@@ -12,16 +12,16 @@ function range(...xs)
 <br>
 
 ```javascript
-const {range} = require('extra-math');
+const xmath = require('extra-math');
 
 
-range(1, 7);
+xmath.range(1, 7);
 // → 6
 
-range(1, 7, 6);
+xmath.range(1, 7, 6);
 // → 6
 
-range(1, 7, 8, 6);
+xmath.range(1, 7, 8, 6);
 // → 7
 ```
 

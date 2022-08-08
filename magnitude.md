@@ -13,12 +13,13 @@ function magnitude(xs)
 <br>
 
 ```javascript
-const {magnitude} = require('extra-math');
+const xmath = require('extra-math');
 
 
-magnitude([5, 9]);
+xmath.magnitude([5, 9]);
 // → 10.295630140987
-magnitude([10, 2, -1]);
+
+xmath.magnitude([10, 2, -1]);
 // → 10.246950765959598
 ```
 

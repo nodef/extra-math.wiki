@@ -14,12 +14,13 @@ function normalize(x, r, R)
 <br>
 
 ```javascript
-const {normalize} = require('extra-math');
+const xmath = require('extra-math');
 
 
-normalize(20, 0, 50);
+xmath.normalize(20, 0, 50);
 // → 0.4
-normalize(-10, 0, 100);
+
+xmath.normalize(-10, 0, 100);
 // → -0.1
 ```
 
@@ -33,3 +34,6 @@ normalize(-10, 0, 100);
 
 
 [normalize]: https://github.com/nodef/extra-math/wiki/normalize
+[constrain]: https://github.com/nodef/extra-math/wiki/constrain
+[remap]: https://github.com/nodef/extra-math/wiki/remap
+[lerp]: https://github.com/nodef/extra-math/wiki/lerp

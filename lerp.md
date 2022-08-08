@@ -14,14 +14,16 @@ function lerp(x, y, t)
 <br>
 
 ```javascript
-const {lerp} = require('extra-math');
+const xmath = require('extra-math');
 
 
-lerp(80, 320, 0.8);
+xmath.lerp(80, 320, 0.8);
 // → 272
-lerp(80, 320, 0.20);
+
+xmath.lerp(80, 320, 0.20);
 // → 128
-lerp(80, 320, 0.32);
+
+xmath.lerp(80, 320, 0.32);
 // → 156.8
 ```
 
@@ -36,3 +38,6 @@ lerp(80, 320, 0.32);
 
 
 [lerp]: https://github.com/nodef/extra-math/wiki/lerp
+[constrain]: https://github.com/nodef/extra-math/wiki/constrain
+[normalize]: https://github.com/nodef/extra-math/wiki/normalize
+[remap]: https://github.com/nodef/extra-math/wiki/remap

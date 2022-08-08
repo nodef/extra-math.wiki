@@ -14,12 +14,13 @@ function distance(xs, ys)
 <br>
 
 ```javascript
-const {distance} = require('extra-math');
+const xmath = require('extra-math');
 
 
-distance([2, -6], [7, 3]);
+xmath.distance([2, -6], [7, 3]);
 // → 10.295630140987
-distance([7, 4, 3], [17, 6, 2]);
+
+xmath.distance([7, 4, 3], [17, 6, 2]);
 // → 10.246950765959598
 ```
 

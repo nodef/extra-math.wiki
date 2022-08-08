@@ -12,16 +12,16 @@ function mean(...xs)
 <br>
 
 ```javascript
-const {mean} = require('extra-math');
+const xmath = require('extra-math');
 
 
-mean(1, 2);
+xmath.mean(1, 2);
 // → 1.5
 
-mean(1, 2, 3);
+xmath.mean(1, 2, 3);
 // → 2
 
-mean(1, 2, 3, 4);
+xmath.mean(1, 2, 3, 4);
 // → 2.5
 ```
 

@@ -1,6 +1,6 @@
 Find the number of ways to choose k elements from a set of n elements.
 
-> Similar: [binomial], [multinomial].
+> Similar: [factorial], [binomial], [multinomial].
 
 <br>
 
@@ -13,16 +13,16 @@ function binomial(n, k)
 <br>
 
 ```javascript
-const {binomial} = require('extra-math');
+const xmath = require('extra-math');
 
 
-binomial(4, 1);
+xmath.binomial(4, 1);
 // → 4
 
-binomial(4, 2);
+xmath.binomial(4, 2);
 // → 6
 
-binomial(4, 3);
+xmath.binomial(4, 3);
 // → 4
 ```
 
@@ -38,3 +38,4 @@ binomial(4, 3);
 
 [binomial]: https://github.com/nodef/extra-math/wiki/binomial
 [multinomial]: https://github.com/nodef/extra-math/wiki/multinomial
+[factorial]: https://github.com/nodef/extra-math/wiki/factorial

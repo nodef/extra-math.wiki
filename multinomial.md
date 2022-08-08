@@ -1,6 +1,6 @@
 Find the number of ways to put n objects in m bins (n=sum(kᵢ)).
 
-> Similar: [binomial], [multinomial].
+> Similar: [factorial], [binomial], [multinomial].
 
 <br>
 
@@ -12,16 +12,16 @@ function multinomial(...ks)
 <br>
 
 ```javascript
-const {multinomial} = require('extra-math');
+const xmath = require('extra-math');
 
 
-multinomial(1, 2);
+xmath.multinomial(1, 2);
 // → 3
 
-multinomial(1, 2, 3);
+xmath.multinomial(1, 2, 3);
 // → 60
 
-multinomial(1, 2, 3, 4);
+xmath.multinomial(1, 2, 3, 4);
 // → 12600
 ```
 
@@ -36,3 +36,4 @@ multinomial(1, 2, 3, 4);
 
 [binomial]: https://github.com/nodef/extra-math/wiki/binomial
 [multinomial]: https://github.com/nodef/extra-math/wiki/multinomial
+[factorial]: https://github.com/nodef/extra-math/wiki/factorial

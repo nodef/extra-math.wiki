@@ -16,12 +16,13 @@ function remap(x, r, R, t, T)
 <br>
 
 ```javascript
-const {remap} = require('extra-math');
+const xmath = require('extra-math');
 
 
-remap(25, 0, 100, 0, 1366);
+xmath.remap(25, 0, 100, 0, 1366);
 // → 341.5
-remap(110, 0, 100, -20, -10);
+
+xmath.remap(110, 0, 100, -20, -10);
 // → -9
 ```
 
@@ -32,6 +33,17 @@ remap(110, 0, 100, -20, -10);
 ## References
 
 - [map(): Processing reference](https://processing.org/reference/map_.html)
+- [map-number package by Manolin](https://www.npmjs.com/package/map-number)
+- [remap-number package by Roger Berg Falk](https://www.npmjs.com/package/remap-number)
+- [value-map package by Tommy](https://www.npmjs.com/package/value-map)
+- [range-map package by Ashley Fletcher](https://www.npmjs.com/package/range-map)
+- [rate-map package by @shinnn](https://www.npmjs.com/package/rate-map)
+- [range-fit package by Ben Greenier](https://www.npmjs.com/package/range-fit)
+- [map(): Arduino reference](https://www.arduino.cc/reference/en/language/functions/math/map/)
+- [map(): Processing  reference](https://processing.org/reference/map_.html)
 
 
 [remap]: https://github.com/nodef/extra-math/wiki/remap
+[constrain]: https://github.com/nodef/extra-math/wiki/constrain
+[normalize]: https://github.com/nodef/extra-math/wiki/normalize
+[lerp]: https://github.com/nodef/extra-math/wiki/lerp

@@ -14,14 +14,16 @@ function constrain(x, min, max)
 <br>
 
 ```javascript
-const {constrain} = require('extra-math');
+const xmath = require('extra-math');
 
 
-constrain(20, 0, 50);
+xmath.constrain(20, 0, 50);
 // → 20
-constrain(-10, 0, 100);
+
+xmath.constrain(-10, 0, 100);
 // → 0
-constrain(120, 0, 100);
+
+xmath.constrain(120, 0, 100);
 // → 100
 ```
 
@@ -44,3 +46,6 @@ constrain(120, 0, 100);
 
 
 [constrain]: https://github.com/nodef/extra-math/wiki/constrain
+[normalize]: https://github.com/nodef/extra-math/wiki/normalize
+[remap]: https://github.com/nodef/extra-math/wiki/remap
+[lerp]: https://github.com/nodef/extra-math/wiki/lerp

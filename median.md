@@ -12,16 +12,16 @@ function median(...xs)
 <br>
 
 ```javascript
-const {median} = require('extra-math');
+const xmath = require('extra-math');
 
 
-median(1, 7);
+xmath.median(1, 7);
 // → 4
 
-median(1, 7, 8);
+xmath.median(1, 7, 8);
 // → 7
 
-median(1, 7, 8, 10);
+xmath.median(1, 7, 8, 10);
 // → 7.5
 ```
 
@@ -31,7 +31,7 @@ median(1, 7, 8, 10);
 
 ## References
 
-- [Calculating median - javascript @jdmdevdotnet](https://stackoverflow.com/questions/45309447/calculating-median-javascript)
+- [Calculating median - javascript](https://stackoverflow.com/questions/45309447/calculating-median-javascript)
 - [Median: Wikipedia](https://en.wikipedia.org/wiki/Median)
 
 

@@ -1,8 +1,5 @@
 Find the nth root of a number (ⁿ√).
 
-> Alternatives: [root].<br>
-> Similar: [root].
-
 <br>
 
 ```javascript
@@ -14,12 +11,13 @@ function root(x, n)
 <br>
 
 ```javascript
-const {root} = require('extra-math');
+const xmath = require('extra-math');
 
 
-root(25, 2);
+xmath.root(25, 2);
 // → 5
-root(-8, 3);
+
+xmath.root(-8, 3);
 // → -2
 ```
 
@@ -30,6 +28,3 @@ root(-8, 3);
 ## References
 
 - [alawatthe/MathLib root.ts](https://github.com/alawatthe/MathLib/blob/master/src/Functn/functions/root.ts)
-
-
-[root]: https://github.com/nodef/extra-math/wiki/root

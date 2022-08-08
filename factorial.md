@@ -1,12 +1,11 @@
 Find the factorial of a number.
 
-> Alternatives: [factorial].<br>
-> Similar: [factorial].
+> Similar: [factorial], [binomial], [multinomial].
 
 <br>
 
 ```javascript
-function factorial(n, k)
+function factorial(n, k?)
 // n: a number
 // k: denominator factorial [0]
 ```
@@ -14,14 +13,16 @@ function factorial(n, k)
 <br>
 
 ```javascript
-const {factorial} = require('extra-math');
+const xmath = require('extra-math');
 
 
-factorial(5);
+xmath.factorial(5);
 // → 120
-factorial(6);
+
+xmath.factorial(6);
 // → 720
-factorial(7);
+
+xmath.factorial(7);
 // → 5040
 ```
 
@@ -36,3 +37,5 @@ factorial(7);
 
 
 [factorial]: https://github.com/nodef/extra-math/wiki/factorial
+[binomial]: https://github.com/nodef/extra-math/wiki/binomial
+[multinomial]: https://github.com/nodef/extra-math/wiki/multinomial

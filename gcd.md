@@ -12,16 +12,16 @@ function gcd(...xs)
 <br>
 
 ```javascript
-const {gcd} = require('extra-math');
+const xmath = require('extra-math');
 
 
-gcd(6, 15);
+xmath.gcd(6, 15);
 // → 3
 
-gcd(6, 15, 21);
+xmath.gcd(6, 15, 21);
 // → 3
 
-gcd(6, 15, 20);
+xmath.gcd(6, 15, 20);
 // → 1
 ```
 

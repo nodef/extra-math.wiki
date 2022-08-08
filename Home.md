@@ -1,1 +1,1 @@
-Welcome to the extra-math wiki!
+Welcome to the extra-number wiki!
